@@ -1846,6 +1846,7 @@
         "freebox-os.com",
         "freeboxos.com",
         "freemyip.com",
+        "freshasite.com",
         "from-ak.com",
         "from-al.com",
         "from-ar.com",
@@ -3260,7 +3261,8 @@
         "edu.gr",
         "gov.gr",
         "net.gr",
-        "org.gr"
+        "org.gr",
+        "simplesite.gr"
     ],
     "group": [
         "discourse.group"
@@ -8190,7 +8192,6 @@
         "serveftp.org",
         "servegame.org",
         "si.eu.org",
-        "simplesite.gr",
         "sk.eu.org",
         "small-web.org",
         "spdns.org",
