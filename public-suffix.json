@@ -221,6 +221,7 @@
         "mocha.app",
         "modelence.app",
         "mtls.run.app",
+        "mysoftr.app",
         "mythex.app",
         "netlify.app",
         "ngrok-free.app",
@@ -1103,6 +1104,7 @@
         "ftpaccess.cc",
         "game-server.cc",
         "gu.cc",
+        "hidns.cc",
         "instances.spawn.cc",
         "loc.cc",
         "myphotos.cc",
@@ -2564,6 +2566,7 @@
         "vfs.cloud9.us-west-1.amazonaws.com",
         "vfs.cloud9.us-west-2.amazonaws.com",
         "vipsinaapp.com",
+        "visordeploy.com",
         "vivenushop.com",
         "vs.mythic-beasts.com",
         "vultrobjects.com",
@@ -3373,6 +3376,7 @@
         "half.host",
         "iserv.host",
         "jele.host",
+        "lifedb.host",
         "myfast.host",
         "tempurl.host",
         "voati.host",
@@ -6270,7 +6274,8 @@
         "sc.kr",
         "seoul.kr",
         "ulsan.kr",
-        "vki.kr"
+        "vki.kr",
+        "zzo.kr"
     ],
     "krd": [
         "co.krd",
@@ -7026,6 +7031,9 @@
         "nom.ni",
         "org.ni",
         "web.ni"
+    ],
+    "ninja": [
+        "dyn.ninja"
     ],
     "nl": [
         "123website.nl",
@@ -8304,6 +8312,7 @@
         "ngrok.pizza"
     ],
     "pk": [
+        "1sol.pk",
         "ac.pk",
         "biz.pk",
         "com.pk",
@@ -8783,7 +8792,8 @@
         "val.run",
         "vercel.run",
         "web.val.run",
-        "wix.run"
+        "wix.run",
+        "xver.run"
     ],
     "rw": [
         "ac.rw",
@@ -8929,6 +8939,7 @@
     "site": [
         "agental.site",
         "ams.scw.site",
+        "applippli.site",
         "artifen.site",
         "barsy.site",
         "byen.site",
@@ -8941,6 +8952,7 @@
         "cpanel.site",
         "cyon.site",
         "docsflowy.site",
+        "elf.site",
         "eu-west-1.convex.site",
         "fastvps.site",
         "figma-gov.site",
