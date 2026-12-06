@@ -1123,8 +1123,10 @@
         "us.cc"
     ],
     "cd": [
+        "bot.cd",
         "cc.cd",
-        "gov.cd"
+        "gov.cd",
+        "l.cd"
     ],
     "ch": [
         "123website.ch",
@@ -1565,6 +1567,7 @@
         "barsycenter.com",
         "barsyonline.com",
         "base44-sandbox.com",
+        "bbroot.com",
         "bigscoots-staging.com",
         "blogdns.com",
         "blogspot.com",
@@ -8105,6 +8108,7 @@
         "dnsalias.org",
         "dnsdojo.org",
         "doesntexist.org",
+        "dontexist.org",
         "doomdns.org",
         "dpdns.org",
         "dsmynas.org",
@@ -9226,7 +9230,6 @@
     ],
     "tn": [
         "com.tn",
-        "dontexist.org",
         "ens.tn",
         "fin.tn",
         "gov.tn",
