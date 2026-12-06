@@ -8105,7 +8105,6 @@
         "dnsalias.org",
         "dnsdojo.org",
         "doesntexist.org",
-        "dontexist.org",
         "doomdns.org",
         "dpdns.org",
         "dsmynas.org",
@@ -9227,6 +9226,7 @@
     ],
     "tn": [
         "com.tn",
+        "dontexist.org",
         "ens.tn",
         "fin.tn",
         "gov.tn",
