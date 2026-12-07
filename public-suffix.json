@@ -2112,6 +2112,7 @@
         "on-vapor.com",
         "oncilla.mythic-beasts.com",
         "onhomemade.com",
+        "oninferno.net",
         "onrender.com",
         "onthewifi.com",
         "onza.mythic-beasts.com",
@@ -6885,7 +6886,6 @@
         "ny-1.paas.massivegrid.net",
         "ny-2.paas.massivegrid.net",
         "office-on-the.net",
-        "oninferno.net",
         "opik.net",
         "ownip.net",
         "p.azurewebsites.net",
@@ -8704,7 +8704,8 @@
         "asso.re",
         "can.re",
         "com.re",
-        "netlib.re"
+        "netlib.re",
+        "var.re"
     ],
     "reviews": [
         "aem.reviews"
