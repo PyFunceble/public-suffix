@@ -1032,6 +1032,7 @@
         "org.bt"
     ],
     "build": [
+        "frmr.build",
         "shiptoday.build",
         "v0.build",
         "windsurf.build"
@@ -2867,6 +2868,7 @@
         "is-cool.dev",
         "is-not-a.dev",
         "iserv.dev",
+        "lancert.dev",
         "lcl.dev",
         "lclstage.dev",
         "localplayer.dev",
@@ -3623,6 +3625,7 @@
         "cloudbeesusercontent.io",
         "co.io",
         "com.io",
+        "ctfd.io",
         "cust.dev.thingdust.io",
         "cust.disrec.thingdust.io",
         "cust.prod.thingdust.io",
@@ -6364,6 +6367,7 @@
         "dweb.link",
         "eth.link",
         "faable.link",
+        "frmr.link",
         "inbrowser.link",
         "ipfs.nftstorage.link",
         "ipfs.storacha.link",
@@ -8804,6 +8808,7 @@
         "database.run",
         "development.run",
         "ferrite.run",
+        "frmr.run",
         "iran.liara.run",
         "liara.run",
         "lovable.run",
