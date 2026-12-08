@@ -9,7 +9,8 @@
         "mil.ac",
         "net.ac",
         "org.ac",
-        "sch.ac"
+        "sch.ac",
+        "zz.ac"
     ],
     "academy": [
         "official.academy"
@@ -171,6 +172,7 @@
     ],
     "app": [
         "abasthan.app",
+        "agent37.app",
         "agilevibes.app",
         "aiven.app",
         "aiwebinfra.app",
@@ -188,6 +190,7 @@
         "cloudflare.app",
         "cloudzyro.app",
         "codepen.app",
+        "codigate.app",
         "convex.app",
         "corespeed.app",
         "crbts.app",
@@ -207,6 +210,7 @@
         "frmr.app",
         "frontend.encr.app",
         "gadget.app",
+        "getadri.app",
         "github.app",
         "glideos.app",
         "hackclub.app",
@@ -2112,7 +2116,6 @@
         "on-vapor.com",
         "oncilla.mythic-beasts.com",
         "onhomemade.com",
-        "oninferno.net",
         "onrender.com",
         "onthewifi.com",
         "onza.mythic-beasts.com",
@@ -2876,6 +2879,7 @@
         "ngrok-free.dev",
         "ngrok.dev",
         "objects.lp.dev",
+        "onamp.dev",
         "pa.crm.dev",
         "pagelemon.dev",
         "pages.dev",
@@ -2894,6 +2898,7 @@
         "replit.dev",
         "runcontainers.dev",
         "s.brave.dev",
+        "shipo.dev",
         "sites.reliantlabs.dev",
         "stg.dev",
         "stgstage.dev",
@@ -6886,6 +6891,7 @@
         "ny-1.paas.massivegrid.net",
         "ny-2.paas.massivegrid.net",
         "office-on-the.net",
+        "oninferno.net",
         "opik.net",
         "ownip.net",
         "p.azurewebsites.net",
@@ -9488,7 +9494,8 @@
         "royal-commission.uk",
         "sch.uk",
         "service.gov.uk",
-        "weeklylottery.org.uk"
+        "weeklylottery.org.uk",
+        "wwxx.uk"
     ],
     "us": [
         "aberdeen.wa.us",
@@ -9960,6 +9967,7 @@
         "org.ye"
     ],
     "yt": [
+        "int.yt",
         "org.yt"
     ],
     "za": [
