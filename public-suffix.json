@@ -8800,9 +8800,11 @@
         "vps.myjino.ru"
     ],
     "run": [
+        "apps.mistral.run",
         "appwrite.run",
         "build.run",
         "canva.run",
+        "cloud.mistral.run",
         "cloud.run",
         "code.run",
         "database.run",
