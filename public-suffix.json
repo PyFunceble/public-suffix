@@ -1135,6 +1135,7 @@
     "cd": [
         "bot.cd",
         "cc.cd",
+        "ee.cd",
         "gov.cd",
         "l.cd"
     ],
