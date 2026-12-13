@@ -9307,7 +9307,6 @@
         "myaddr.tools"
     ],
     "top": [
-        "ntdll.top",
         "wadl.top"
     ],
     "tr": [
