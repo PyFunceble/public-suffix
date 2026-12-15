@@ -1251,6 +1251,7 @@
         "mgdb.fr-par.scw.cloud",
         "mgdb.nl-ams.scw.cloud",
         "mgdb.pl-waw.scw.cloud",
+        "ngrok.pro",
         "nl-ams-1.baremetal.scw.cloud",
         "nodes.k8s.fr-par.scw.cloud",
         "nodes.k8s.nl-ams.scw.cloud",
@@ -8681,7 +8682,6 @@
         "keenetic.pro",
         "law.pro",
         "med.pro",
-        "ngrok.pro",
         "prod.enter.pro",
         "recht.pro"
     ],
