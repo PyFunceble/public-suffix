@@ -2411,7 +2411,6 @@
         "s3-website.me-south-1.amazonaws.com",
         "s3-website.sa-east-1.amazonaws.com",
         "s3-website.sg.object.ncloudstorage.com",
-        "s3-website.us-east-1.amazonaws.com",
         "s3-website.us-east-2.amazonaws.com",
         "s3-website.us-gov-east-1.amazonaws.com",
         "s3-website.us-gov-west-1.amazonaws.com",
@@ -6325,6 +6324,7 @@
         "or.kr",
         "pe.kr",
         "re.kr",
+        "s3-website.us-east-1.amazonaws.com",
         "sc.kr",
         "seoul.kr",
         "ulsan.kr",
@@ -8640,8 +8640,7 @@
         "zgora.pl",
         "zgorzelec.pl",
         "zp.gov.pl",
-        "zpisdn.gov.pl",
-        "zzo.kr"
+        "zpisdn.gov.pl"
     ],
     "place": [
         "co.place",
