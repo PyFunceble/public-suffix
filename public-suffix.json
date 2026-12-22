@@ -2142,6 +2142,7 @@
         "on-vapor.com",
         "oncilla.mythic-beasts.com",
         "onhomemade.com",
+        "onmajoriso.com",
         "onrender.com",
         "onthewifi.com",
         "onza.mythic-beasts.com",
@@ -2500,7 +2501,6 @@
         "same-app.com",
         "same-preview.com",
         "saves-the-whales.com",
-        "scrysec.com",
         "securitytactics.com",
         "selfip.com",
         "sells-for-less.com",
@@ -2715,6 +2715,7 @@
         "org.cu"
     ],
     "cv": [
+        "co.cv",
         "com.cv",
         "dev.cv",
         "edu.cv",
@@ -3693,6 +3694,7 @@
         "jp.ngrok.io",
         "keenetic.io",
         "kiloapps.io",
+        "kleap.io",
         "loginline.io",
         "lolipop.io",
         "mailerpage.io",
@@ -6604,6 +6606,9 @@
         "barsy.mobi",
         "dscloud.mobi"
     ],
+    "moe": [
+        "pride.moe"
+    ],
     "mp": [
         "ju.mp"
     ],
@@ -9114,6 +9119,7 @@
         "heiyu.space",
         "hf.space",
         "manus.space",
+        "merka.space",
         "myfast.space",
         "project.space",
         "static.hf.space",
