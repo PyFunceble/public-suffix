@@ -2083,7 +2083,6 @@
         "likescandy.com",
         "linodeobjects.com",
         "live-website.com",
-        "localhost.cc",
         "localtonet.com",
         "logoip.com",
         "loseyourip.com",
@@ -8875,6 +8874,7 @@
         "liara.run",
         "lovable.run",
         "migration.run",
+        "myaddr.tools",
         "needle.run",
         "onporter.run",
         "ravendb.run",
@@ -9341,8 +9341,7 @@
         "prequalifyme.today"
     ],
     "tools": [
-        "dyn.addr.tools",
-        "myaddr.tools"
+        "dyn.addr.tools"
     ],
     "top": [
         "wadl.top"
