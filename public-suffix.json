@@ -8874,7 +8874,6 @@
         "liara.run",
         "lovable.run",
         "migration.run",
-        "myaddr.tools",
         "needle.run",
         "onporter.run",
         "ravendb.run",
@@ -9341,7 +9340,8 @@
         "prequalifyme.today"
     ],
     "tools": [
-        "dyn.addr.tools"
+        "dyn.addr.tools",
+        "myaddr.tools"
     ],
     "top": [
         "wadl.top"
